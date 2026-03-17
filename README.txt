@@ -1,0 +1,1 @@
+ejercicio de creación de jenkinsfile dando opción a elegir rama al buildear y definiendo variables de entorno, también haciendo uso de configfile
